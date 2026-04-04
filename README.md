@@ -1,5 +1,6 @@
 # 💫 About Me:
-i am a bca student <br>always ready to learn and explore new things<br>
+I am a BCA student <br>Always ready to l
+Learn and Explore new things<br>
 
 
 ## 🌐 Socials:
